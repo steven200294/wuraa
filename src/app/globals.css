@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wero-black: #000000;
+  --color-wero-yellow: #FFD400;
+  --color-wero-white: #FFFFFF;
+  --color-wero-green: #064E3B;
+}
+
+/* Base styles and fonts */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .bg-force-black {
+    background-color: #000000 !important;
+  }
+
+  .shadow-soft {
+    box-shadow: 0 4px 40px -2px rgba(0, 0, 0, 0.04);
+  }
+
+  .shadow-hover {
+    box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.08);
+  }
+
+  .shadow-bento {
+    box-shadow: 0 4px 24px -6px rgba(0, 0, 0, 0.04), 0 0 1px 0 rgba(0, 0, 0, 0.09);
+  }
+}
